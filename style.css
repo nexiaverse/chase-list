@@ -57,3 +57,80 @@ footer {
 #add-card:hover {
     background: var(--border);
 }
+/* Card dialog */
+
+#card-dialog {
+    width: 90%;
+    max-width: 420px;
+    max-height: 85vh;
+    padding: 24px;
+    background: var(--card-background);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: 0 8px 40px #62507326;
+    overflow-y: auto;
+}
+
+#card-dialog::backdrop {
+    background: #30263e66;
+    backdrop-filter: blur(4px);
+}
+
+#card-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#card-form h2 {
+    text-align: center;
+    font-weight: normal;
+    margin: 0 0 16px;
+}
+
+#card-form label {
+    font-size: 13px;
+}
+
+#card-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--background);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#card-form input:focus {
+    outline: 1px solid var(--accent);
+}
+
+#image-preview {
+    width: 140px;
+    max-width: 100%;
+    border-radius: 8px;
+    margin: 10px auto;
+}
+
+#card-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#card-form button[type="submit"] {
+    background: var(--accent);
+    color: #ffffff;
+    margin-top: 12px;
+}
+
+#cancel-card {
+    background: transparent;
+    color: var(--text);
+}
