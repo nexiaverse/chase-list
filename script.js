@@ -1,5 +1,6 @@
 const addButton = document.getElementById("add-card");
 
 addButton.addEventListener("click", function () {
-    alert("Let's add a new card!");
+    addButton.textContent = "It works!";
+    addButton.style.backgroundColor = "#dcd0eb";
 });
