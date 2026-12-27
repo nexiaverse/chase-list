@@ -197,3 +197,84 @@ footer {
 #image-preview[hidden] {
     display: none;
 }
+#card-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.chase-card {
+    position: relative;
+    background: #faf7ff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    min-width: 0;
+    transition: opacity 0.3s ease;
+}
+
+.card-art {
+    width: 100%;
+    max-width: 200px;
+    aspect-ratio: 5 / 7;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.card-name {
+    font-size: 17px;
+    font-weight: normal;
+    margin: 12px 0 4px;
+}
+
+.card-set {
+    font-size: 11px;
+    opacity: 0.65;
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+}
+
+.card-price {
+    font-size: 20px;
+    color: #9474bc;
+    margin: 12px 0;
+}
+
+.purchase-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.purchase-status input {
+    accent-color: #9474bc;
+    width: 16px;
+    height: 16px;
+}
+
+.delete-card {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 50%;
+    background: #e8ddf5;
+    color: var(--text);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.chase-card.purchased {
+    opacity: 0.55;
+}
+
+.chase-card.purchased .card-price {
+    text-decoration: line-through;
+}
